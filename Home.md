@@ -15,4 +15,4 @@ Design a automatic shoe polishing machine of compact size The machine should be 
 
 ### The function of the system
 
-
+![FUNCTIONAL TREE](![screenshot 4](https://user-images.githubusercontent.com/47131506/52909104-54cb1280-32a8-11e9-9914-57e799b34876.png))
