@@ -11,5 +11,8 @@ Design a automatic shoe polishing machine of compact size The machine should be 
 
 
 ## BLACK BOX MODEL
+![BLACK](![screenshot 2](https://user-images.githubusercontent.com/47131506/52909059-8db6b780-32a7-11e9-847d-881bb5064848.png))
+
+### The function of the system
 
 
