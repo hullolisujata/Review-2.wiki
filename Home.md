@@ -35,9 +35,7 @@ Design a automatic shoe polishing machine of compact size The machine should be 
 Morphological chartby exploring the other alternative means of acheiveing the functions
 
 |Function|Mean1|Mean2|Mean3|Mean4|
-
 |--------|-----|-----|-----|-----|
-
 |Indication|sensor|LED light|sound|digital screen|
 |Cleaning|soft brush|cloth|vaccum|sponge|
 |Liquid dispenser|wax|liquid polisher|sprayer|dyes|
