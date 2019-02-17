@@ -30,6 +30,7 @@ Design a automatic shoe polishing machine of compact size The machine should be 
 1. starts polishing.
 
 ![FUNCTIONAL TREE](![screenshot 4](https://user-images.githubusercontent.com/47131506/52909104-54cb1280-32a8-11e9-9914-57e799b34876.png))
+![screenshot 6](https://user-images.githubusercontent.com/47131506/52909857-babd9700-32b4-11e9-8f7d-4d94ee4b253c.png)
 
 
 Morphological chartby exploring the other alternative means of acheiveing the functions
