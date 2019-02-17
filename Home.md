@@ -14,5 +14,22 @@ Design a automatic shoe polishing machine of compact size The machine should be 
 ![BLACK](![screenshot 2](https://user-images.githubusercontent.com/47131506/52909059-8db6b780-32a7-11e9-847d-881bb5064848.png))
 
 ### The function of the system
+### Place the shoe 
+1. sense the shoe
+1. machine gives an indication it starts working.
+
+### cleaning
+1. welt brush starts rotating.
+1. cleans the shoes
+1. Gives indication after cleaning.
+
+### Polishing
+1. Senses the cleaned shoe.
+1. Add liquid dispenser.
+1. Takes liquid dispenser.
+1. starts polishing.
 
 ![FUNCTIONAL TREE](![screenshot 4](https://user-images.githubusercontent.com/47131506/52909104-54cb1280-32a8-11e9-9914-57e799b34876.png))
+
+
+
