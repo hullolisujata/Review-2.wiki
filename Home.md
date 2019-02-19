@@ -1,6 +1,5 @@
 # Problem definition
-Design a automatic shoe polishing machine of compact size.The machine should cost less than 4000 Rs and enable hand free operation . It must take less than 10 minutes to polish a pair of shoes, weight of the machine should be less than 5 kg.The machine must gives an indication after shoe polishing and also after completion of wax/liquid.Combined operation of polishing and cleaning at one place. The shoe must be cleaned before polishing and it has got different colors of wax.
-
+Design a automatic shoe polishing machine of compact size.The machine should cost less than 4000 Rs and enable hand free operation . It must take less than 10 minutes to polish a pair of shoes, weight of the machine should be less than 5 kg.The machine must gives an indication after shoe polishing and also after completion of wax/liquid.Combined operation of polishing and cleaning at one place. The shoe must be cleaned before polishing.
 
 ### List the inputs and outputs of the system and represent the black box model
 |INPUTS|OUTPUTS|
