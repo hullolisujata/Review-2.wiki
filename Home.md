@@ -6,7 +6,7 @@ Design a automatic shoe polishing machine of compact size The machine should be 
 |INPUTS|OUTPUTS|
 |------|-------|
 |Electrical energy|Sound and heat energy|
-|Liquid dispenser|Extracted by fibres|
+|Liquid dispenser|Extracted by fibers|
 |Shoes|Clean and polished shoes|
 
 
@@ -15,7 +15,7 @@ Design a automatic shoe polishing machine of compact size The machine should be 
 
 ### The function of the system
 ### Place the shoe 
-1. sense the shoe
+1. senses the shoe
 1. machine gives an indication it starts working.
 
 ### cleaning
