@@ -5,7 +5,7 @@ Design a automatic shoe polishing machine of compact size.The machine should cos
 |INPUTS|OUTPUTS|
 |------|-------|
 |Electrical energy|Sound and heat energy|
-|Liquid dispenser|Extracted by fibers|
+|Add wax|Extracted by fibers|
 |Shoes|Clean and polished shoes|
 
 
@@ -24,8 +24,8 @@ Design a automatic shoe polishing machine of compact size.The machine should cos
 
 ### Polishing
 1. Senses the cleaned shoe.
-1. Add liquid dispenser.
-1. Takes liquid dispenser.
+1. Add wax.
+1. Takes wax.
 1. starts polishing.
 
 ![FUNCTIONAL TREE](![screenshot 4](https://user-images.githubusercontent.com/47131506/52909104-54cb1280-32a8-11e9-9914-57e799b34876.png))
