@@ -32,12 +32,12 @@ Design a automatic shoe polishing machine of compact size.The machine should cos
 ![screenshot 6](https://user-images.githubusercontent.com/47131506/52909857-babd9700-32b4-11e9-8f7d-4d94ee4b253c.png)
 
 
-Morphological chartby exploring the other alternative means of acheiveing the functions
+Morphological chart by exploring the other alternative means of acheiving the functions
 
-|Function|Mean1|Mean2|Mean3|Mean4|
+|Function|Mean 1|Mean 2|Mean 3|Mean 4|
 |--------|-----|-----|-----|-----|
 |Indication|sensor|LED light|sound|digital screen|
-|Cleaning|soft brush|cloth|vaccum|sponge|
+|Cleaning|soft brush|cloth|vacuum|sponge|
 |Liquid dispenser|wax|liquid polisher|sprayer|dyes|
 |Polishing|horse hair buffing brush|hard cloth|fur|polishing brush|
 
