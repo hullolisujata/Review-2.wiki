@@ -27,11 +27,11 @@ Design a automatic shoe polishing machine of compact size.The machine should cos
 1. Gives indication after polishing.
 ![](![Screenshot (36)](https://user-images.githubusercontent.com/47131506/56894964-26866200-6aa5-11e9-8cb8-13c08ff84cec.png))
 
-![FUNCTIONAL TREE]
+ ### ![FUNCTIONAL TREE]
+![](![Screenshot (40)](https://user-images.githubusercontent.com/47131506/56895644-57679680-6aa7-11e9-879f-e1c60f863b8d.png))
 
 
-
-Morphological chart by exploring the other alternative means of acheiving the functions
+### Morphological chart by exploring the other alternative means of acheiving the functions
 
 |Function|Mean 1|Mean 2|Mean 3|Mean 4|
 |--------|-----|-----|-----|-----|
