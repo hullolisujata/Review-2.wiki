@@ -19,13 +19,12 @@ Design a automatic shoe polishing machine of compact size.The machine should cos
 ### cleaning
 1. welt brush starts rotating.
 1. cleans the shoes
-1. Gives indication after cleaning.
 
 ### Polishing
-1. Senses the cleaned shoe.
 1. Add wax.
 1. Takes wax.
 1. starts polishing.
+1. Gives indication after polishing.
 
 ![FUNCTIONAL TREE](![screenshot 4](https://user-images.githubusercontent.com/47131506/52909104-54cb1280-32a8-11e9-9914-57e799b34876.png))
 ![screenshot 6](https://user-images.githubusercontent.com/47131506/52909857-babd9700-32b4-11e9-8f7d-4d94ee4b253c.png)
