@@ -28,7 +28,7 @@ Design a automatic shoe polishing machine of compact size.The machine should cos
 ![](![Screenshot (36)](https://user-images.githubusercontent.com/47131506/56894964-26866200-6aa5-11e9-8cb8-13c08ff84cec.png))
 
 ![FUNCTIONAL TREE]
-![screenshot 6](https://user-images.githubusercontent.com/47131506/52909857-babd9700-32b4-11e9-8f7d-4d94ee4b253c.png)
+
 
 
 Morphological chart by exploring the other alternative means of acheiving the functions
