@@ -5,7 +5,6 @@ Design a automatic shoe polishing machine of compact size.The machine should cos
 |INPUTS|OUTPUTS|
 |------|-------|
 |Electrical energy|Sound and heat energy|
-
 |Shoes|Clean and polished shoes|
 
 
