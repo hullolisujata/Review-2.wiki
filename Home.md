@@ -25,6 +25,7 @@ Design a automatic shoe polishing machine of compact size.The machine should cos
 1. Takes wax.
 1. starts polishing.
 1. Gives indication after polishing.
+![](![Screenshot (36)](https://user-images.githubusercontent.com/47131506/56894964-26866200-6aa5-11e9-8cb8-13c08ff84cec.png))
 
 ![FUNCTIONAL TREE](![screenshot 4](https://user-images.githubusercontent.com/47131506/52909104-54cb1280-32a8-11e9-9914-57e799b34876.png))
 ![screenshot 6](https://user-images.githubusercontent.com/47131506/52909857-babd9700-32b4-11e9-8f7d-4d94ee4b253c.png)
